@@ -1,49 +1,99 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio Mariana Pacheco</title>
+    <title>Portfólio Mariana Pacheco</title>
     <link rel="stylesheet" href="css/style.css">
 
 </head>
+
 <body>
     <header class="main-header">
-        <div class="logo"> Mariana Pacheco </div>
+        <div class="logo">
+            <a href="#hero">Mariana Pacheco</a>
+        </div>
 
-        <nav>
-            <ul>
-        <li><a href="#">HOME</a></li>
-         <li><a href="#">Sobre mim</a></li>
-         <li><a href="#">Projetos</a></li>
-         <li><a href="#">Contatos</a></li>
-
-            </ul>
-        </nav>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contatos">Contatos</a></li>
+                    <li><a href="curriculo.pdf" download>Baixar Currículo</a></li>
+                </ul>
+            </nav>
     </header>
+    <section class="hero" id="hero">
 
-        <main class="content">
-            
-            <h1> Sobre mim
-                <h3> texto sobre quem sou bla ba bla</h3>
-            </h1>
+        <h1>Olá! Eu sou a Mariana Pacheco!</h1>
+        <img src="img/1718794297124.jpg" alt="Foto de Mariana Pacheco">
 
-            <h2>Projetos
-                <h3> meus projetos com imagens</h3>
-                <img src="" alt="">
-                <img src="" alt="">
-                <img src="" alt="">
-            </h2>
+        <p>Formada em Gestão de Recursos Humanos pela UNINOVE, Bacharel em História pela UNICID e Desenvolvedora
+            Front-end em formação pelo SENAC SP. Busco criar interfaces modernas, responsivas e acessíveis enquanto
+            amplio meus conhecimentos em desenvolvimento web.</p>
+    </section>
 
-            <h2>
-                Contatos
-                <li><a href="#">meu email</a></li>
-         <li><a href="#">meu linkedin </a></li>
-         <li><a href="#">meu WhatsApp</a></li>                
-            </h2>
+    <main class="content">
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <p>texto sobre mim......</p>
+        </section>
 
-        </main>
-    </div>
-    
+        <section id="habilidades">
+
+            <h2>Habilidades</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Git</li>
+                <li>GitHub</li>
+            </ul>
+
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <p>texto sobre meus projetos desenvolvidos</p>
+
+            <div class="cards">
+                <article class="card">
+                    <img src="" alt="Site de Viagens">
+                    <h3>Site de Viagens</h3>
+                    <p>Projeto desenvolvido em HTML e CSS para aperfeiçoar habilidades</p>
+                </article>
+
+                <article class="card">
+                    <img src="" alt="Site de notícias">
+                    <h3>Site de notícias</h3>
+                    <p>Página responsiva desenvolvida com HTML e CSS </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contatos">
+            <h2>Contatos</h2>
+            <ul>
+                <li><a href="mailto:mariana.pacheco013@gmail.com?subject=Contato pelo Portfólio">
+                        Enviar e-mail</a></li>
+                <li><a href="https://www.linkedin.com/in/marianapacheco013" target="_blank" rel="noopener noreferrer">
+                        Dá uma olhada no meu LinkedIn!
+                    </a></li>
+            </ul>
+        </section>
+
+    </main>
+    <footer>
+
+        <p>
+            © 2026 Mariana Pacheco. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
 </body>
+
 </html>
